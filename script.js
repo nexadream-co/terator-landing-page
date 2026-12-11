@@ -5,10 +5,10 @@
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 
-  // Hairline under the sticky nav once the global nav has scrolled away.
+  // Hairline under the sticky nav once the page has scrolled.
   const nav = document.getElementById("localNav");
   if (nav) {
-    const onScroll = () => nav.classList.toggle("is-stuck", window.scrollY > 44);
+    const onScroll = () => nav.classList.toggle("is-stuck", window.scrollY > 4);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
   }

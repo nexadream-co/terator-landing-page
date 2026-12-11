@@ -13,7 +13,8 @@ Situs statis: `index.html`, `style.css`, `script.js`, dan folder `assets/`. Tida
 | `script.js` | Garis di navigasi saat di-scroll, animasi muncul, dan tombol geser galeri |
 | `assets/screens/` | Screenshot aplikasi (WebP), diambil dari `store/source/screens/` di repo aplikasi |
 | `assets/photos/` | Foto dari [Unsplash](https://unsplash.com) (Unsplash License) |
-| `assets/logo/` | Ikon Terator dan logo Nexadream (dari nexadream.id) |
+| `assets/logo/` | Ikon aplikasi, logo Terator transparan (`terator-mark.png`), dan logo Nexadream (dari nexadream.id) |
+| `favicon.png` | Favicon dari logo Terator tanpa latar |
 | `assets/og-image.png` | Gambar pratinjau saat link dibagikan (grafik fitur Play Store) |
 | `logo/` | Logo lama, disimpan untuk tautan lama |
 
