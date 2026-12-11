@@ -1,699 +1,590 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Terator - Template Surat Generator | Buat Surat Resmi dalam Hitungan Detik</title>
-    <meta name="description"
-        content="Terator adalah aplikasi generator template surat resmi terlengkap. Ratusan template siap pakai, edit cepat, export PDF, dan simpan draft. Download gratis sekarang!" />
-    <meta name="keywords"
-        content="template surat, generator surat, surat resmi, surat dinas, aplikasi surat, terator" />
-    <meta name="author" content="nexadream.id" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terator - Template Surat Generator | Surat Resmi dalam Hitungan Menit</title>
+  <meta name="description"
+    content="Terator membantu Anda membuat surat resmi dari ponsel: 289 template surat sekolah, pekerjaan, desa, bisnis, dan lainnya. Pilih template, isi data, simpan sebagai PDF." />
+  <meta name="keywords"
+    content="template surat, contoh surat, surat izin sakit, surat lamaran kerja, surat keterangan domisili, surat pernyataan, kop surat, generator surat, aplikasi surat" />
+  <meta name="author" content="Nexadream" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="canonical" href="https://terator.nexadream.id/" />
+  <link rel="icon" type="image/png" href="assets/logo/terator-icon.png" />
+  <link rel="apple-touch-icon" href="assets/logo/terator-icon.png" />
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
-        rel="stylesheet" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Terator" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:url" content="https://terator.nexadream.id/" />
+  <meta property="og:title" content="Terator - Bikin surat resmi dalam hitungan menit" />
+  <meta property="og:description" content="289 template surat resmi. Pilih template, isi data, simpan sebagai PDF." />
+  <meta property="og:image" content="https://terator.nexadream.id/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
 
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        inter: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        primary: {
-                            50: '#eef2ff',
-                            100: '#e0e7ff',
-                            200: '#c7d2fe',
-                            300: '#a5b4fc',
-                            400: '#818cf8',
-                            500: '#6366f1',
-                            600: '#4f46e5',
-                            700: '#4338ca',
-                            800: '#3730a3',
-                            900: '#312e81',
-                            950: '#1e1b4b',
-                        },
-                        accent: {
-                            50: '#f0f9ff',
-                            100: '#e0f2fe',
-                            200: '#bae6fd',
-                            300: '#7dd3fc',
-                            400: '#38bdf8',
-                            500: '#0ea5e9',
-                            600: '#0284c7',
-                            700: '#0369a1',
-                        },
-                    },
-                },
-            },
-        }
-    </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@500&display=swap"
+    rel="stylesheet" />
 
-    <!-- FontAwesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add("js");</script>
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css" />
-
-    <!-- Favicon -->
-    <link rel="icon" href="logo/terator.png" type="image/png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Terator",
+    "operatingSystem": "Android",
+    "applicationCategory": "ProductivityApplication",
+    "inLanguage": "id",
+    "url": "https://terator.nexadream.id/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.caraguna.terator",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
+    "publisher": { "@type": "Organization", "name": "Nexadream", "url": "https://nexadream.id" }
+  }
+  </script>
 </head>
 
-<body class="font-inter text-gray-800 bg-white antialiased overflow-x-hidden">
+<body>
+  <!-- Global nav -->
+  <nav class="global-nav" aria-label="Navigasi utama">
+    <div class="wrap-wide h-full flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2" aria-label="Terator, ke atas halaman">
+        <img src="assets/logo/terator-icon.png" alt="" width="22" height="22" class="rounded-[6px]" />
+        <span class="!text-[14px] font-semibold !text-[color:var(--ink)]">Terator</span>
+      </a>
+      <div class="flex items-center gap-6">
+        <a href="https://nexadream.id" target="_blank" rel="noopener" class="hidden sm:inline">Nexadream</a>
+        <a href="mailto:halo@nexadream.id" class="hidden sm:inline">Kontak</a>
+        <a href="https://wa.me/6285159664106" target="_blank" rel="noopener">Bantuan</a>
+      </div>
+    </div>
+  </nav>
 
-    <!-- ==================== NAVBAR ==================== -->
-    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 bg-transparent">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16 lg:h-20">
-                <!-- Logo -->
-                <a href="#" class="flex items-center gap-3 group">
-                    <img src="logo/terator.png" alt="Logo Terator"
-                        class="h-12 rounded-xl group-hover:scale-110 transition-transform duration-300"
-                        id="navbar-logo" />
-                </a>
-
-                <!-- Desktop Menu -->
-                <div class="hidden md:flex items-center gap-8">
-                    <a href="#fitur"
-                        class="nav-link text-white/80 hover:text-white font-medium text-sm tracking-wide transition-colors duration-300">Fitur</a>
-                    <a href="#cara-kerja"
-                        class="nav-link text-white/80 hover:text-white font-medium text-sm tracking-wide transition-colors duration-300">Cara
-                        Kerja</a>
-                    <a href="#tutorial"
-                        class="nav-link text-white/80 hover:text-white font-medium text-sm tracking-wide transition-colors duration-300">Tutorial</a>
-                    <a href="#kontak"
-                        class="nav-link text-white/80 hover:text-white font-medium text-sm tracking-wide transition-colors duration-300">Kontak</a>
-                    <a href="https://play.google.com/store/apps/details?id=com.caraguna.terator&hl=en" target="_blank"
-                        rel="noopener noreferrer"
-                        class="bg-white text-primary-700 hover:bg-primary-50 font-semibold text-sm px-6 py-2.5 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5">
-                        <i class="fa-brands fa-google-play mr-2"></i>Download Sekarang
-                    </a>
-                </div>
-
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn"
-                    class="md:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors"
-                    aria-label="Toggle menu">
-                    <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
-                </button>
-            </div>
+  <!-- Local (sticky) nav -->
+  <div class="local-nav" id="localNav">
+    <div class="wrap-wide h-full flex items-center justify-between">
+      <a href="#" class="title">Terator</a>
+      <div class="flex items-center gap-7">
+        <div class="links hidden md:flex items-center gap-7">
+          <a href="#sorotan">Sorotan</a>
+          <a href="#cara-kerja">Cara kerja</a>
+          <a href="#template">Template</a>
+          <a href="#kop-surat">Kop surat</a>
+          <a href="#premium">Premium</a>
+          <a href="#faq">FAQ</a>
         </div>
+        <a href="https://play.google.com/store/apps/details?id=com.caraguna.terator" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Unduh</a>
+      </div>
+    </div>
+  </div>
 
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="md:hidden hidden bg-white/95 backdrop-blur-xl shadow-2xl border-t border-gray-100">
-            <div class="px-6 py-6 space-y-4">
-                <a href="#fitur"
-                    class="mobile-nav-link block text-gray-700 hover:text-primary-600 font-medium text-base py-2 transition-colors">Fitur</a>
-                <a href="#cara-kerja"
-                    class="mobile-nav-link block text-gray-700 hover:text-primary-600 font-medium text-base py-2 transition-colors">Cara
-                    Kerja</a>
-                <a href="#tutorial"
-                    class="mobile-nav-link block text-gray-700 hover:text-primary-600 font-medium text-base py-2 transition-colors">Tutorial</a>
-                <a href="#kontak"
-                    class="mobile-nav-link block text-gray-700 hover:text-primary-600 font-medium text-base py-2 transition-colors">Kontak</a>
-                <a href="https://play.google.com/store/apps/details?id=com.caraguna.terator&hl=en" target="_blank"
-                    rel="noopener noreferrer"
-                    class="block text-center bg-primary-600 text-white font-semibold text-base px-6 py-3 rounded-xl shadow-lg hover:bg-primary-700 transition-all duration-300">
-                    <i class="fa-brands fa-google-play mr-2"></i>Download Sekarang
-                </a>
-            </div>
+  <main>
+    <!-- Hero -->
+    <section class="pt-14 md:pt-20 text-center overflow-hidden">
+      <div class="wrap-wide">
+        <p class="eyebrow reveal">Baru di versi 1.8.1: 80 template tambahan</p>
+        <h1 class="display mt-3 reveal d1">Surat resmi.<br /><span class="text-gradient">Beres dalam hitungan menit.</span></h1>
+        <p class="subhead mt-6 max-w-[640px] mx-auto reveal d2">
+          Pilih dari 289 template, isi data sekali, lalu simpan sebagai PDF. Semuanya dari ponsel.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-4 reveal d3">
+          <a href="https://play.google.com/store/apps/details?id=com.caraguna.terator" target="_blank" rel="noopener" class="btn btn-lg btn-primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3a1.4 1.4 0 0 0-.6 1.2v17a1.4 1.4 0 0 0 .6 1.2l9.5-9.7zM15.2 13.1l2.6 2.6-11.1 6.3zM6.7 2l11.1 6.3-2.6 2.6zM19 9l2.6 1.5a1.7 1.7 0 0 1 0 3L19 15l-2.9-3z"/></svg>Unduh di Google Play</a>
+          <a href="#cara-kerja" class="link">Lihat cara kerjanya <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
         </div>
-    </nav>
+      </div>
 
-    <!-- ==================== HERO SECTION ==================== -->
-    <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
-        <!-- Background Gradient -->
-        <div class="absolute inset-0 bg-gradient-to-br from-primary-950 via-primary-800 to-accent-700"></div>
-        <!-- Decorative Shapes -->
-        <div class="absolute inset-0 overflow-hidden">
-            <div
-                class="absolute -top-40 -right-40 w-[600px] h-[600px] bg-primary-500/20 rounded-full blur-3xl animate-pulse-slow">
-            </div>
-            <div class="absolute -bottom-40 -left-40 w-[500px] h-[500px] bg-accent-500/20 rounded-full blur-3xl animate-pulse-slow"
-                style="animation-delay: 2s;"></div>
-            <div
-                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary-400/10 rounded-full blur-3xl">
-            </div>
+      <div class="hero-stage mt-14 md:mt-20 reveal d2">
+        <div class="phone side left" style="--w:clamp(200px,22vw,290px)">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/detail-kop.webp" width="780" height="1688" alt="Pratinjau Surat Keterangan Domisili dengan kop surat" loading="eager" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+        <div class="phone center" style="--w:clamp(240px,27vw,340px)">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/home.webp" width="780" height="1688" alt="Beranda Terator dengan pencarian template dan daftar kategori" loading="eager" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+        <div class="phone side right" style="--w:clamp(200px,22vw,290px)">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/editor.webp" width="780" height="1688" alt="Editor Surat Lamaran Pekerjaan" loading="eager" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+      </div>
+      <div class="-mt-24 md:-mt-28 pb-20 md:pb-24 px-5 relative z-10">
+        <div class="capsule">
+          <div>Gratis di Google Play<small>89 template gratis, 200 template Premium</small></div>
+          <a href="https://play.google.com/store/apps/details?id=com.caraguna.terator" target="_blank" rel="noopener" class="btn btn-sm btn-primary !text-[14px] !px-4 !py-2">Unduh sekarang</a>
         </div>
-        <!-- Grid Pattern Overlay -->
-        <div class="absolute inset-0 opacity-[0.03]"
-            style="background-image: url('data:image/svg+xml,%3Csvg width=&quot;60&quot; height=&quot;60&quot; viewBox=&quot;0 0 60 60&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Cg fill=&quot;none&quot; fill-rule=&quot;evenodd&quot;%3E%3Cg fill=&quot;%23ffffff&quot; fill-opacity=&quot;1&quot;%3E%3Cpath d=&quot;M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z&quot;/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');">
-        </div>
-
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-40">
-            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-                <!-- Left Content -->
-                <div class="text-center lg:text-left" data-reveal="left">
-                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
-                        Buat Surat Resmi
-                        <span class="bg-gradient-to-r from-accent-300 to-blue-300 bg-clip-text text-transparent"> dalam
-                            Hitungan Detik</span>
-                    </h1>
-                    <p class="text-lg sm:text-xl text-white/70 leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
-                        Terator menyediakan ratusan template surat siap pakai. Cukup pilih, isi data, dan langsung cetak
-                        atau unduh dalam format PDF. Semudah itu!
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                        <a href="https://play.google.com/store/apps/details?id=com.caraguna.terator&hl=en"
-                            target="_blank" rel="noopener noreferrer"
-                            class="group inline-flex items-center justify-center gap-3 bg-white text-primary-700 font-bold text-base px-8 py-4 rounded-2xl shadow-2xl hover:shadow-white/25 hover:-translate-y-1 transition-all duration-300">
-                            <i class="fa-brands fa-google-play text-xl group-hover:scale-110 transition-transform"></i>
-                            Download di Play Store
-                        </a>
-                        <a href="#fitur"
-                            class="inline-flex items-center justify-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 text-white font-semibold text-base px-8 py-4 rounded-2xl hover:bg-white/20 transition-all duration-300">
-                            <i class="fa-solid fa-arrow-down text-sm"></i>
-                            Pelajari Lebih Lanjut
-                        </a>
-                    </div>
-
-                    <!-- Stats -->
-                    <div class="flex items-center gap-8 mt-10 justify-center lg:justify-start">
-                        <div class="text-center">
-                            <div class="text-2xl font-bold text-white">100+</div>
-                            <div class="text-white/50 text-xs mt-1">Template Surat</div>
-                        </div>
-                        <div class="w-px h-10 bg-white/20"></div>
-                        <div class="text-center">
-                            <div class="text-2xl font-bold text-white">5K+</div>
-                            <div class="text-white/50 text-xs mt-1">Pengguna</div>
-                        </div>
-                        <div class="w-px h-10 bg-white/20"></div>
-                        <div class="text-center">
-                            <div class="text-2xl font-bold text-white">4.0<i
-                                    class="fa-solid fa-star text-yellow-400 text-sm ml-1"></i></div>
-                            <div class="text-white/50 text-xs mt-1">Rating</div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right - Phone Mockup -->
-                <div class="relative flex justify-center lg:justify-end" data-reveal="right">
-                    <div class="relative">
-                        <!-- Glow Effect -->
-                        <div
-                            class="absolute inset-0 bg-gradient-to-br from-primary-400/30 to-accent-400/30 blur-3xl rounded-full scale-110">
-                        </div>
-                        <!-- Phone Frame -->
-                        <div
-                            class="relative bg-gray-900 rounded-[3rem] p-3 shadow-2xl shadow-black/40 border border-white/10 max-w-[280px] sm:max-w-[300px]">
-                            <div
-                                class="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-6 bg-gray-900 rounded-b-2xl z-10">
-                            </div>
-                            <img src="screenshoots/home.jpeg" alt="Tampilan utama aplikasi Terator"
-                                class="rounded-[2.4rem] w-full" />
-                        </div>
-                        <!-- Floating Cards -->
-                        <div
-                            class="absolute -left-8 top-1/4 bg-white/95 backdrop-blur-sm rounded-2xl p-3 shadow-xl animate-float hidden sm:flex items-center gap-3">
-                            <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center">
-                                <i class="fa-solid fa-file-pdf text-green-600"></i>
-                            </div>
-                            <div>
-                                <div class="text-xs font-bold text-gray-800">Export PDF</div>
-                                <div class="text-[10px] text-gray-500">Siap cetak!</div>
-                            </div>
-                        </div>
-                        <div class="absolute -right-6 bottom-1/3 bg-white/95 backdrop-blur-sm rounded-2xl p-3 shadow-xl animate-float hidden sm:flex items-center gap-3"
-                            style="animation-delay: 1.5s;">
-                            <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center">
-                                <i class="fa-solid fa-bolt text-blue-600"></i>
-                            </div>
-                            <div>
-                                <div class="text-xs font-bold text-gray-800">Super Cepat</div>
-                                <div class="text-[10px] text-gray-500">
-                                    < 1 Menit</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Scroll Indicator -->
-            <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden lg:block">
-                <div class="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center">
-                    <div class="w-1.5 h-3 bg-white/60 rounded-full mt-2 animate-bounce"></div>
-                </div>
-            </div>
+      </div>
     </section>
 
-    <!-- ==================== FITUR UTAMA ==================== -->
-    <section id="fitur" class="py-24 lg:py-32 bg-gray-50 relative overflow-hidden">
-        <!-- Decorative -->
-        <div
-            class="absolute top-0 right-0 w-96 h-96 bg-primary-100/50 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl">
-        </div>
-        <div
-            class="absolute bottom-0 left-0 w-80 h-80 bg-accent-100/50 rounded-full translate-y-1/2 -translate-x-1/2 blur-3xl">
-        </div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-16 lg:mb-20" data-reveal="up">
-                <span
-                    class="inline-block bg-primary-100 text-primary-700 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">Fitur
-                    Unggulan</span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-5">
-                    Semua yang Anda Butuhkan untuk <span class="text-primary-600">Membuat Surat</span>
-                </h2>
-                <p class="text-lg text-gray-500 leading-relaxed">
-                    Terator dirancang untuk mempermudah pembuatan surat resmi dengan fitur-fitur canggih yang intuitif
-                    dan mudah digunakan.
-                </p>
-            </div>
-
-            <!-- Features Grid -->
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
-                <!-- Feature 1 -->
-                <div class="feature-card group bg-white rounded-3xl p-8 shadow-sm hover:shadow-2xl border border-gray-100 hover:border-primary-200 transition-all duration-500 hover:-translate-y-2"
-                    data-reveal="up" data-delay="0">
-                    <div
-                        class="w-14 h-14 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg shadow-primary-200">
-                        <i class="fa-solid fa-file-lines text-white text-xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Ratusan Template</h3>
-                    <p class="text-gray-500 leading-relaxed text-sm">Koleksi lengkap template surat resmi, dinas,
-                        pribadi, dan bisnis yang siap pakai kapan saja.</p>
-                </div>
-
-                <!-- Feature 2 -->
-                <div class="feature-card group bg-white rounded-3xl p-8 shadow-sm hover:shadow-2xl border border-gray-100 hover:border-accent-200 transition-all duration-500 hover:-translate-y-2"
-                    data-reveal="up" data-delay="100">
-                    <div
-                        class="w-14 h-14 bg-gradient-to-br from-accent-500 to-accent-700 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg shadow-accent-200">
-                        <i class="fa-solid fa-pen-to-square text-white text-xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Edit Cepat</h3>
-                    <p class="text-gray-500 leading-relaxed text-sm">Editor intuitif yang memungkinkan Anda mengisi dan
-                        menyesuaikan surat hanya dalam hitungan detik.</p>
-                </div>
-
-                <!-- Feature 3 -->
-                <div class="feature-card group bg-white rounded-3xl p-8 shadow-sm hover:shadow-2xl border border-gray-100 hover:border-green-200 transition-all duration-500 hover:-translate-y-2"
-                    data-reveal="up" data-delay="200">
-                    <div
-                        class="w-14 h-14 bg-gradient-to-br from-green-500 to-green-700 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg shadow-green-200">
-                        <i class="fa-solid fa-file-pdf text-white text-xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Export PDF</h3>
-                    <p class="text-gray-500 leading-relaxed text-sm">Langsung unduh surat dalam format PDF berkualitas
-                        tinggi, siap cetak dan dikirimkan.</p>
-                </div>
-
-                <!-- Feature 4 -->
-                <div class="feature-card group bg-white rounded-3xl p-8 shadow-sm hover:shadow-2xl border border-gray-100 hover:border-amber-200 transition-all duration-500 hover:-translate-y-2"
-                    data-reveal="up" data-delay="300">
-                    <div
-                        class="w-14 h-14 bg-gradient-to-br from-amber-500 to-amber-700 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg shadow-amber-200">
-                        <i class="fa-solid fa-floppy-disk text-white text-xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Simpan Draft</h3>
-                    <p class="text-gray-500 leading-relaxed text-sm">Simpan pekerjaan Anda dan lanjutkan kapan saja.
-                        Semua draft tersimpan aman di perangkat Anda.</p>
-                </div>
-            </div>
-
-            <!-- Feature Screenshots -->
-            <div class="mt-20 lg:mt-28" data-reveal="up">
-                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 lg:gap-6">
-                    <div
-                        class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
-                        <img src="screenshoots/search-letter.jpeg" alt="Cari template surat"
-                            class="w-full rounded-2xl group-hover:scale-105 transition-transform duration-500" />
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl flex items-end p-4">
-                            <span class="text-white text-xs font-semibold">Cari Template</span>
-                        </div>
-                    </div>
-                    <div
-                        class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
-                        <img src="screenshoots/letter-editor.jpeg" alt="Editor surat"
-                            class="w-full rounded-2xl group-hover:scale-105 transition-transform duration-500" />
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl flex items-end p-4">
-                            <span class="text-white text-xs font-semibold">Editor Surat</span>
-                        </div>
-                    </div>
-                    <div
-                        class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
-                        <img src="screenshoots/preview-letter.jpeg" alt="Preview surat"
-                            class="w-full rounded-2xl group-hover:scale-105 transition-transform duration-500" />
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl flex items-end p-4">
-                            <span class="text-white text-xs font-semibold">Preview Surat</span>
-                        </div>
-                    </div>
-                    <div
-                        class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
-                        <img src="screenshoots/download-letter.jpeg" alt="Download surat"
-                            class="w-full rounded-2xl group-hover:scale-105 transition-transform duration-500" />
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl flex items-end p-4">
-                            <span class="text-white text-xs font-semibold">Download Surat</span>
-                        </div>
-                    </div>
-                    <div
-                        class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 col-span-2 sm:col-span-1">
-                        <img src="screenshoots/my-file.jpeg" alt="File saya"
-                            class="w-full rounded-2xl group-hover:scale-105 transition-transform duration-500" />
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl flex items-end p-4">
-                            <span class="text-white text-xs font-semibold">File Tersimpan</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <!-- Highlights -->
+    <section id="sorotan" class="band section">
+      <div class="wrap-wide flex items-end justify-between gap-6">
+        <h2 class="headline reveal">Lihat lebih dekat.</h2>
+        <a href="https://play.google.com/store/apps/details?id=com.caraguna.terator" target="_blank" rel="noopener" class="link hidden sm:inline-flex reveal">Coba di ponsel Anda <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+      </div>
+      <div class="gallery mt-12" id="gallery" tabindex="0" aria-label="Sorotan fitur Terator">
+        <div class="gallery-card tint-blue">
+            <p class="cap">Beranda. <span>Cari template atau buka yang sering dipakai.</span></p>
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/home.webp" width="780" height="1688" alt="Beranda Terator dengan pencarian template dan daftar kategori" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
+<div class="gallery-card ">
+            <p class="cap">Template per kategori. <span>Yang bertanda Premium terbuka setelah berlangganan.</span></p>
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/list-pekerjaan.webp" width="780" height="1688" alt="Daftar template Surat Pekerjaan" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
+<div class="gallery-card tint-violet">
+            <p class="cap">Isi data surat. <span>Boleh dilewati, nanti bisa diubah di editor.</span></p>
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/form.webp" width="780" height="1688" alt="Form isi data Surat Lamaran Pekerjaan" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
+<div class="gallery-card ">
+            <p class="cap">Pilih Akun Surat. <span>Nama, alamat, dan tanda tangan terisi sendiri.</span></p>
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/pilih-akun.webp" width="780" height="1688" alt="Memilih Akun Surat untuk mengisi surat" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
+<div class="gallery-card tint-blue">
+            <p class="cap">Edit sesukanya. <span>Ukuran huruf, tebal, miring, garis bawah.</span></p>
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/editor.webp" width="780" height="1688" alt="Editor Surat Lamaran Pekerjaan" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
+<div class="gallery-card tint-gold">
+            <p class="cap">Kop surat instansi. <span>Satu sentuhan untuk menampilkan kop di atas surat.</span></p>
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/detail-kop.webp" width="780" height="1688" alt="Pratinjau Surat Keterangan Domisili dengan kop surat" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
+<div class="gallery-card ">
+            <p class="cap">File Saya. <span>Surat tersimpan rapi, bisa dibuka dan diunduh lagi.</span></p>
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/file-saya.webp" width="780" height="1688" alt="Daftar surat tersimpan di File Saya" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
+      </div>
+      <div class="wrap-wide mt-8 flex justify-end gap-3">
+        <button class="paddle" id="galleryPrev" aria-label="Sebelumnya"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button class="paddle" id="galleryNext" aria-label="Berikutnya"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
     </section>
 
-    <!-- ==================== CARA KERJA ==================== -->
-    <section id="cara-kerja" class="py-24 lg:py-32 bg-white relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-16 lg:mb-20" data-reveal="up">
-                <span
-                    class="inline-block bg-accent-100 text-accent-700 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">Cara
-                    Kerja</span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-5">
-                    Tiga Langkah <span class="text-primary-600">Mudah</span>
-                </h2>
-                <p class="text-lg text-gray-500 leading-relaxed">
-                    Tidak perlu keahlian khusus. Siapapun bisa membuat surat resmi profesional hanya dalam hitungan
-                    menit.
-                </p>
-            </div>
-
-            <!-- Steps -->
-            <div class="grid md:grid-cols-3 gap-8 lg:gap-12 relative">
-                <!-- Connector Line (Desktop) -->
-                <div
-                    class="hidden md:block absolute top-24 left-[20%] right-[20%] h-0.5 bg-gradient-to-r from-primary-200 via-accent-200 to-green-200">
-                </div>
-
-                <!-- Step 1 -->
-                <div class="relative text-center" data-reveal="up" data-delay="0">
-                    <div
-                        class="relative z-10 w-20 h-20 bg-gradient-to-br from-primary-500 to-primary-700 rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-xl shadow-primary-200 rotate-3 hover:rotate-0 transition-transform duration-500">
-                        <span class="text-white text-2xl font-black">1</span>
-                    </div>
-                    <div class="bg-gray-50 rounded-3xl p-8 border border-gray-100">
-                        <div class="w-16 h-16 bg-primary-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
-                            <i class="fa-solid fa-magnifying-glass text-primary-600 text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-3">Pilih Template</h3>
-                        <p class="text-gray-500 text-sm leading-relaxed">Telusuri ratusan template surat yang tersedia
-                            dan pilih yang sesuai kebutuhan Anda.</p>
-                    </div>
-                </div>
-
-                <!-- Step 2 -->
-                <div class="relative text-center" data-reveal="up" data-delay="150">
-                    <div
-                        class="relative z-10 w-20 h-20 bg-gradient-to-br from-accent-500 to-accent-700 rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-xl shadow-accent-200 -rotate-3 hover:rotate-0 transition-transform duration-500">
-                        <span class="text-white text-2xl font-black">2</span>
-                    </div>
-                    <div class="bg-gray-50 rounded-3xl p-8 border border-gray-100">
-                        <div class="w-16 h-16 bg-accent-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
-                            <i class="fa-solid fa-keyboard text-accent-600 text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-3">Isi Data</h3>
-                        <p class="text-gray-500 text-sm leading-relaxed">Lengkapi formulir yang tersedia dengan data
-                            yang diperlukan. Simpel dan cepat!</p>
-                    </div>
-                </div>
-
-                <!-- Step 3 -->
-                <div class="relative text-center" data-reveal="up" data-delay="300">
-                    <div
-                        class="relative z-10 w-20 h-20 bg-gradient-to-br from-green-500 to-green-700 rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-xl shadow-green-200 rotate-3 hover:rotate-0 transition-transform duration-500">
-                        <span class="text-white text-2xl font-black">3</span>
-                    </div>
-                    <div class="bg-gray-50 rounded-3xl p-8 border border-gray-100">
-                        <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
-                            <i class="fa-solid fa-download text-green-600 text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-3">Unduh / Cetak</h3>
-                        <p class="text-gray-500 text-sm leading-relaxed">Unduh surat dalam format PDF atau cetak
-                            langsung. Surat resmi Anda siap digunakan!</p>
-                    </div>
-                </div>
-            </div>
+    <!-- How it works -->
+    <section id="cara-kerja" class="section">
+      <div class="wrap-wide">
+        <div class="max-w-[760px]">
+          <p class="kicker text-[color:var(--slate)] reveal">Cara kerja</p>
+          <h2 class="headline mt-3 reveal d1">Tiga langkah. Tanpa mengetik ulang data diri.</h2>
+          <p class="body-lg mt-6 reveal d2">
+            Simpan data Anda sekali sebagai <strong>Akun Surat</strong>. Setiap kali membuat surat, nama, alamat,
+            nomor telepon, sampai tanda tangan langsung terisi di tempatnya.
+          </p>
         </div>
+        <div class="grid md:grid-cols-3 gap-5 mt-14">
+          <div class="tile-mist step-card reveal">
+            <span class="num">1</span>
+            <h3 class="kicker mt-5">Pilih template</h3>
+            <p class="body-lg mt-2">Cari dengan kata kunci atau telusuri 8 kategori surat.</p>
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/list-pekerjaan.webp" width="780" height="1688" alt="Daftar template Surat Pekerjaan" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
+          <div class="tile-mist step-card reveal d1">
+            <span class="num">2</span>
+            <h3 class="kicker mt-5">Isi data</h3>
+            <p class="body-lg mt-2">Lengkapi isian khusus surat, lalu pilih Akun Surat yang dipakai.</p>
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/form.webp" width="780" height="1688" alt="Form isi data Surat Lamaran Pekerjaan" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
+          <div class="tile-mist step-card reveal d2">
+            <span class="num">3</span>
+            <h3 class="kicker mt-5">Edit dan simpan PDF</h3>
+            <p class="body-lg mt-2">Rapikan kalimatnya di editor, simpan, lalu kirim atau cetak.</p>
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/editor.webp" width="780" height="1688" alt="Editor Surat Lamaran Pekerjaan" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- ==================== TUTORIAL VIDEO ==================== -->
-    <section id="tutorial" class="py-24 lg:py-32 bg-gray-50 relative overflow-hidden">
-        <!-- Decorative -->
-        <div class="absolute inset-0">
-            <div class="absolute top-20 left-10 w-72 h-72 bg-primary-100/40 rounded-full blur-3xl"></div>
-            <div class="absolute bottom-20 right-10 w-60 h-60 bg-accent-100/40 rounded-full blur-3xl"></div>
+    <!-- Templates -->
+    <section id="template" class="band section">
+      <div class="wrap-wide">
+        <div class="grid md:grid-cols-2 gap-8 items-end">
+          <div>
+            <p class="kicker text-[color:var(--slate)] reveal">Template surat</p>
+            <h2 class="headline mt-3 reveal d1">289 template.<br />8 kategori.</h2>
+          </div>
+          <p class="body-lg md:pb-2 reveal d2">
+            Dari surat izin sakit sampai perjanjian kerja sama. Setiap template ditulis dengan bahasa resmi yang
+            lazim dipakai di sekolah, kantor, dan kelurahan, dan bisa Anda ubah sebelum disimpan.
+          </p>
         </div>
-
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-            <div class="text-center max-w-3xl mx-auto mb-12 lg:mb-16" data-reveal="up">
-                <span class="inline-block bg-red-100 text-red-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">
-                    <i class="fa-brands fa-youtube mr-2"></i>Video Tutorial
-                </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-5">
-                    Buat Surat dalam <span class="text-primary-600">1 Menit!</span>
-                </h2>
-                <p class="text-lg text-gray-500 leading-relaxed">
-                    Lihat betapa mudahnya membuat surat resmi menggunakan Terator. Ikuti tutorial singkat berikut ini.
-                </p>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5 mt-14">
+          <div class="cat reveal">
+            <div class="flex items-start justify-between gap-3">
+              <div class="count">38<span>template</span></div>
+              <div class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></div>
             </div>
-
-            <!-- YouTube Embed -->
-            <div class="relative" data-reveal="up">
-                <div
-                    class="bg-gradient-to-br from-primary-600 to-accent-600 rounded-3xl p-1.5 shadow-2xl shadow-primary-200/50">
-                    <div class="relative w-full overflow-hidden rounded-[1.3rem] bg-black"
-                        style="padding-bottom: 56.25%;">
-                        <iframe class="absolute inset-0 w-full h-full"
-                            src="https://www.youtube.com/embed/XgT0B6bd1MM?rel=0"
-                            title="Tutorial Terator - Buat Surat dalam 1 Menit" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowfullscreen></iframe>
-                    </div>
-                </div>
-                <!-- Floating label -->
-                <div
-                    class="absolute -bottom-5 left-1/2 -translate-x-1/2 bg-white rounded-full px-6 py-2.5 shadow-xl border border-gray-100 flex items-center gap-2">
-                    <i class="fa-solid fa-clock text-primary-600 text-sm"></i>
-                    <span class="text-sm font-semibold text-gray-700">Durasi: Hanya 1 Menit!</span>
-                </div>
+            <div class="mt-auto">
+              <div class="name">Surat Sekolah</div>
+              <div class="meta">Izin sekolah, beasiswa, cuti akademik, skripsi</div>
             </div>
+          </div>
+<div class="cat reveal d1">
+            <div class="flex items-start justify-between gap-3">
+              <div class="count">36<span>template</span></div>
+              <div class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg></div>
+            </div>
+            <div class="mt-auto">
+              <div class="name">Surat Pekerjaan</div>
+              <div class="meta">Lamaran, resign, cuti, magang</div>
+            </div>
+          </div>
+<div class="cat reveal d2">
+            <div class="flex items-start justify-between gap-3">
+              <div class="count">41<span>template</span></div>
+              <div class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></div>
+            </div>
+            <div class="mt-auto">
+              <div class="name">Surat Desa</div>
+              <div class="meta">Tidak mampu, domisili, pengantar KTP dan SKCK</div>
+            </div>
+          </div>
+<div class="cat reveal d3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="count">40<span>template</span></div>
+              <div class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/></svg></div>
+            </div>
+            <div class="mt-auto">
+              <div class="name">Surat Bisnis</div>
+              <div class="meta">Penawaran, kerja sama, pesanan</div>
+            </div>
+          </div>
+<div class="cat reveal">
+            <div class="flex items-start justify-between gap-3">
+              <div class="count">35<span>template</span></div>
+              <div class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg></div>
+            </div>
+            <div class="mt-auto">
+              <div class="name">Surat Umum</div>
+              <div class="meta">Kuasa, pernyataan, undangan</div>
+            </div>
+          </div>
+<div class="cat reveal d1">
+            <div class="flex items-start justify-between gap-3">
+              <div class="count">31<span>template</span></div>
+              <div class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            </div>
+            <div class="mt-auto">
+              <div class="name">Surat Pribadi</div>
+              <div class="meta">Kuasa, pernyataan kehilangan, izin orang tua</div>
+            </div>
+          </div>
+<div class="cat reveal d2">
+            <div class="flex items-start justify-between gap-3">
+              <div class="count">29<span>template</span></div>
+              <div class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></div>
+            </div>
+            <div class="mt-auto">
+              <div class="name">Surat Keuangan</div>
+              <div class="meta">Pinjaman, kwitansi, perjanjian sewa</div>
+            </div>
+          </div>
+<div class="cat reveal d3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="count">39<span>template</span></div>
+              <div class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg></div>
+            </div>
+            <div class="mt-auto">
+              <div class="name">Surat Kesehatan</div>
+              <div class="meta">Izin sakit, rujukan medis, pernyataan sehat</div>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- ==================== DOWNLOAD SECTION ==================== -->
-    <section id="download" class="py-24 lg:py-32 relative overflow-hidden">
-        <!-- Background -->
-        <div class="absolute inset-0 bg-gradient-to-br from-primary-900 via-primary-800 to-primary-950"></div>
-        <div class="absolute inset-0 overflow-hidden">
-            <div class="absolute top-0 left-1/4 w-[500px] h-[500px] bg-accent-500/10 rounded-full blur-3xl"></div>
-            <div class="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-primary-400/10 rounded-full blur-3xl"></div>
+    <!-- Audience -->
+    <section class="section">
+      <div class="wrap-wide">
+        <div class="max-w-[760px]">
+          <p class="kicker text-[color:var(--slate)] reveal">Untuk siapa</p>
+          <h2 class="headline mt-3 reveal d1">Untuk siapa saja yang perlu surat resmi hari ini.</h2>
         </div>
-        <div class="absolute inset-0 opacity-[0.03]"
-            style="background-image: url('data:image/svg+xml,%3Csvg width=&quot;60&quot; height=&quot;60&quot; viewBox=&quot;0 0 60 60&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Cg fill=&quot;none&quot; fill-rule=&quot;evenodd&quot;%3E%3Cg fill=&quot;%23ffffff&quot; fill-opacity=&quot;1&quot;%3E%3Cpath d=&quot;M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z&quot;/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-14">
+          <div class="photo-card reveal">
+            <img src="assets/photos/pelajar.webp" width="1200" height="800" alt="Tiga mahasiswa belajar bersama dengan laptop" loading="lazy" decoding="async" />
+            <div class="txt"><h3>Pelajar dan mahasiswa</h3><p>Izin tidak masuk, permohonan beasiswa, cuti akademik, sampai pengajuan judul skripsi.</p></div>
+          </div>
+<div class="photo-card reveal d1">
+            <img src="assets/photos/pencari-kerja.webp" width="1200" height="800" alt="Papan klip berisi lembar resume di samping laptop" loading="lazy" decoding="async" />
+            <div class="txt"><h3>Pencari kerja</h3><p>Surat lamaran yang rapi dalam beberapa menit, lengkap dengan daftar lampiran.</p></div>
+          </div>
+<div class="photo-card reveal d2">
+            <img src="assets/photos/kantor.webp" width="1200" height="800" alt="Tangan menandatangani dokumen di meja kerja" loading="lazy" decoding="async" />
+            <div class="txt"><h3>Perangkat desa dan RT/RW</h3><p>Keterangan domisili, keterangan tidak mampu, dan surat pengantar dengan kop instansi sendiri.</p></div>
+          </div>
+<div class="photo-card reveal d3">
+            <img src="assets/photos/bisnis.webp" width="1200" height="800" alt="Dua orang berjabat tangan di kantor" loading="lazy" decoding="async" />
+            <div class="txt"><h3>Pelaku usaha</h3><p>Surat penawaran, kerja sama, dan pesanan yang terlihat profesional.</p></div>
+          </div>
         </div>
-
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-            <div data-reveal="up">
-                <div
-                    class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 mb-6">
-                    <i class="fa-brands fa-google-play text-white"></i>
-                    <span class="text-white/90 text-sm font-medium">Tersedia di Google Play</span>
-                </div>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-6 leading-tight">
-                    Siap Membuat Surat<br />dengan Mudah?
-                </h2>
-                <p class="text-lg text-white/60 mb-10 max-w-2xl mx-auto leading-relaxed">
-                    Unduh Terator sekarang dan rasakan kemudahan membuat surat resmi profesional langsung dari
-                    smartphone Anda. Gratis!
-                </p>
-                <a href="https://play.google.com/store/apps/details?id=com.caraguna.terator&hl=en" target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-block hover:-translate-y-1 transition-transform duration-300">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
-                        alt="Download di Google Play Store" class="h-16 sm:h-20 mx-auto drop-shadow-2xl" />
-                </a>
-            </div>
-
-            <!-- App Screenshots Carousel -->
-            <div class="mt-16 flex justify-center gap-4 sm:gap-6" data-reveal="up">
-                <div
-                    class="bg-gray-900 rounded-[2rem] p-2 shadow-2xl border border-white/10 w-36 sm:w-44 -rotate-6 hover:rotate-0 transition-transform duration-500">
-                    <img src="screenshoots/home.jpeg" alt="Home Terator" class="rounded-[1.6rem] w-full" />
-                </div>
-                <div
-                    class="bg-gray-900 rounded-[2rem] p-2 shadow-2xl border border-white/10 w-36 sm:w-44 rotate-0 hover:rotate-3 transition-transform duration-500 -mt-4">
-                    <img src="screenshoots/letter-editor.jpeg" alt="Editor Surat" class="rounded-[1.6rem] w-full" />
-                </div>
-                <div
-                    class="bg-gray-900 rounded-[2rem] p-2 shadow-2xl border border-white/10 w-36 sm:w-44 rotate-6 hover:rotate-0 transition-transform duration-500 hidden sm:block">
-                    <img src="screenshoots/preview-letter.jpeg" alt="Preview Surat" class="rounded-[1.6rem] w-full" />
-                </div>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <!-- ==================== KONTAK ==================== -->
-    <section id="kontak" class="py-24 lg:py-32 bg-white relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-16" data-reveal="up">
-                <span
-                    class="inline-block bg-green-100 text-green-700 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">Hubungi
-                    Kami</span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-5">
-                    Ada Pertanyaan? <span class="text-primary-600">Kami Siap Membantu</span>
-                </h2>
-                <p class="text-lg text-gray-500 leading-relaxed">
-                    Jangan ragu untuk menghubungi kami. Tim kami akan dengan senang hati menjawab pertanyaan Anda.
-                </p>
-            </div>
-
-            <!-- Contact Cards -->
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 max-w-4xl mx-auto">
-                <!-- Email -->
-                <a href="mailto:halo@nexadream.id"
-                    class="group bg-gray-50 hover:bg-primary-50 rounded-3xl p-8 text-center border border-gray-100 hover:border-primary-200 transition-all duration-500 hover:-translate-y-2 hover:shadow-xl"
-                    data-reveal="up" data-delay="0">
-                    <div
-                        class="w-16 h-16 bg-primary-100 group-hover:bg-primary-200 rounded-2xl flex items-center justify-center mx-auto mb-5 transition-colors duration-300">
-                        <i class="fa-solid fa-envelope text-primary-600 text-2xl"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-gray-900 mb-2">Email</h3>
-                    <p class="text-primary-600 font-medium text-sm">halo@nexadream.id</p>
-                </a>
-
-                <!-- WhatsApp -->
-                <a href="https://wa.me/6285159664106" target="_blank" rel="noopener noreferrer"
-                    class="group bg-gray-50 hover:bg-green-50 rounded-3xl p-8 text-center border border-gray-100 hover:border-green-200 transition-all duration-500 hover:-translate-y-2 hover:shadow-xl"
-                    data-reveal="up" data-delay="100">
-                    <div
-                        class="w-16 h-16 bg-green-100 group-hover:bg-green-200 rounded-2xl flex items-center justify-center mx-auto mb-5 transition-colors duration-300">
-                        <i class="fa-brands fa-whatsapp text-green-600 text-2xl"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-gray-900 mb-2">WhatsApp</h3>
-                    <p class="text-green-600 font-medium text-sm">+62 851-5966-4106</p>
-                </a>
-
-                <!-- Lokasi -->
-                <div class="group bg-gray-50 hover:bg-amber-50 rounded-3xl p-8 text-center border border-gray-100 hover:border-amber-200 transition-all duration-500 hover:-translate-y-2 hover:shadow-xl sm:col-span-2 lg:col-span-1"
-                    data-reveal="up" data-delay="200">
-                    <div
-                        class="w-16 h-16 bg-amber-100 group-hover:bg-amber-200 rounded-2xl flex items-center justify-center mx-auto mb-5 transition-colors duration-300">
-                        <i class="fa-solid fa-location-dot text-amber-600 text-2xl"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-gray-900 mb-2">Lokasi</h3>
-                    <p class="text-amber-600 font-medium text-sm">Jember, Jawa Timur</p>
-                </div>
-            </div>
+    <!-- Kop surat -->
+    <section id="kop-surat" class="section pt-0">
+      <div class="wrap-wide">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <div class="order-2 lg:order-1">
+            <span class="badge-premium reveal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg>Premium</span>
+            <h2 class="headline mt-4 reveal d1">Kop surat instansi Anda, di setiap surat.</h2>
+            <p class="body-lg mt-6 reveal d2">
+              Unggah logo, isi nama instansi, alamat, dan kontak, lalu pilih satu dari <strong>4 desain kop</strong>.
+              Aktifkan lewat tombol <strong>Gunakan kop surat</strong> di halaman template, dan kop langsung muncul di
+              bagian atas surat.
+            </p>
+            <ul class="check-list gold mt-8 reveal d3">
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Logo utama dan logo kedua (opsional)</span></li>
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Nama instansi, sub-judul, alamat, telepon, email, dan website</span></li>
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Aktif per surat, sesuai kebutuhan</span></li>
+            </ul>
+          </div>
+          <div class="order-1 lg:order-2 split-media reveal" style="background:linear-gradient(180deg,#fbf1d3 0%,#fff8e6 100%)">
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/kop-surat.webp" width="780" height="1688" alt="Pengaturan kop surat: logo dan identitas instansi" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+            <div class="phone lower">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/detail-kop.webp" width="780" height="1688" alt="Pratinjau Surat Keterangan Domisili dengan kop surat" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- ==================== FOOTER ==================== -->
-    <footer class="bg-gray-950 text-white relative overflow-hidden">
-        <!-- Decorative -->
-        <div
-            class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary-500/50 to-transparent">
+    <!-- Akun surat -->
+    <section class="section pt-0">
+      <div class="wrap-wide">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <div class="split-media reveal" style="background:linear-gradient(180deg,#ebebfc 0%,#f5f5ff 100%)">
+            <div class="phone ">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/akun-surat.webp" width="780" height="1688" alt="Daftar Akun Surat" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+            <div class="phone lower">
+            <span class="key vol-up"></span><span class="key vol-down"></span><span class="key power"></span>
+            <div class="bezel"><div class="screen">
+              <div class="status"><span>09.41</span><span class="sys"><svg viewBox="0 0 18 12" aria-hidden="true"><path fill="currentColor" d="M1 9h2v3H1zM5 6.5h2V12H5zM9 4h2v8H9zM13 1h2v11h-2z"/></svg><svg viewBox="0 0 16 12" aria-hidden="true"><path fill="currentColor" d="M8 12 0 3.6A11.4 11.4 0 0 1 8 0a11.4 11.4 0 0 1 8 3.6z"/></svg><svg viewBox="0 0 24 12" aria-hidden="true"><rect x=".75" y=".75" width="19.5" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="7" rx="1" fill="currentColor"/><rect x="21.5" y="4" width="1.75" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+              <img class="shot" src="assets/screens/pilih-akun.webp" width="780" height="1688" alt="Memilih Akun Surat untuk mengisi surat" loading="lazy" decoding="async" />
+              <span class="cam"></span><span class="glare"></span>
+            </div></div>
+          </div>
+          </div>
+          <div>
+            <p class="kicker text-[color:var(--blue)] reveal">Akun Surat</p>
+            <h2 class="headline mt-3 reveal d1">Satu profil, dipakai untuk semua surat.</h2>
+            <p class="body-lg mt-6 reveal d2">
+              Buat Akun Surat untuk diri sendiri, orang tua, atau anak. Isi identitas dan jabatan sekali, gambar
+              tanda tangan langsung di layar, lalu pilih akun yang sesuai saat membuat surat.
+            </p>
+            <ul class="check-list mt-8 reveal d3">
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tanda tangan digital dengan ketebalan Tipis, Sedang, atau Tebal</span></li>
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Data disimpan di ponsel Anda sendiri</span></li>
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Surat tersimpan di File Saya dan bisa diunduh ulang sebagai PDF</span></li>
+            </ul>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-            <div class="grid md:grid-cols-3 gap-12">
-                <!-- Brand -->
-                <div>
-                    <div class="flex items-center gap-3 mb-5">
-                        <img src="logo/terator-white.png" alt="Logo Terator" class="h-12 rounded-xl" />
-                    </div>
-                    <p class="text-gray-400 text-sm leading-relaxed mb-6 max-w-xs">
-                        Aplikasi generator template surat resmi terlengkap. Buat surat profesional dalam hitungan detik.
-                    </p>
-                    <div class="flex items-center gap-3">
-                        <a href="https://instagram.com/nexadream"
-                            class="w-10 h-10 bg-white/5 hover:bg-primary-600 border border-white/10 rounded-xl flex items-center justify-center transition-all duration-300 hover:-translate-y-1"
-                            aria-label="Instagram">
-                            <i class="fa-brands fa-instagram text-gray-400 hover:text-white"></i>
-                        </a>
-                        <a href="https://www.youtube.com/@nexadream" target="_blank" rel="noopener noreferrer"
-                            class="w-10 h-10 bg-white/5 hover:bg-red-600 border border-white/10 rounded-xl flex items-center justify-center transition-all duration-300 hover:-translate-y-1"
-                            aria-label="YouTube">
-                            <i class="fa-brands fa-youtube text-gray-400 hover:text-white"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Quick Links -->
-                <div>
-                    <h4 class="text-sm font-bold uppercase tracking-wider text-gray-300 mb-5">Navigasi</h4>
-                    <ul class="space-y-3">
-                        <li><a href="#fitur"
-                                class="text-gray-400 hover:text-white text-sm transition-colors duration-300 flex items-center gap-2"><i
-                                    class="fa-solid fa-chevron-right text-[10px] text-primary-500"></i>Fitur</a></li>
-                        <li><a href="#cara-kerja"
-                                class="text-gray-400 hover:text-white text-sm transition-colors duration-300 flex items-center gap-2"><i
-                                    class="fa-solid fa-chevron-right text-[10px] text-primary-500"></i>Cara Kerja</a>
-                        </li>
-                        <li><a href="#tutorial"
-                                class="text-gray-400 hover:text-white text-sm transition-colors duration-300 flex items-center gap-2"><i
-                                    class="fa-solid fa-chevron-right text-[10px] text-primary-500"></i>Tutorial</a></li>
-                        <li><a href="#kontak"
-                                class="text-gray-400 hover:text-white text-sm transition-colors duration-300 flex items-center gap-2"><i
-                                    class="fa-solid fa-chevron-right text-[10px] text-primary-500"></i>Kontak</a></li>
-                        <li><a href="#download"
-                                class="text-gray-400 hover:text-white text-sm transition-colors duration-300 flex items-center gap-2"><i
-                                    class="fa-solid fa-chevron-right text-[10px] text-primary-500"></i>Download</a></li>
-                    </ul>
-                </div>
-
-                <!-- Contact Info -->
-                <div>
-                    <h4 class="text-sm font-bold uppercase tracking-wider text-gray-300 mb-5">Kontak</h4>
-                    <ul class="space-y-4">
-                        <li class="flex items-start gap-3">
-                            <i class="fa-solid fa-envelope text-primary-500 mt-0.5 text-sm"></i>
-                            <a href="mailto:halo@nexadream.id"
-                                class="text-gray-400 hover:text-white text-sm transition-colors">halo@nexadream.id</a>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="fa-brands fa-whatsapp text-green-500 mt-0.5 text-sm"></i>
-                            <a href="https://wa.me/6285159664106" target="_blank" rel="noopener noreferrer"
-                                class="text-gray-400 hover:text-white text-sm transition-colors">+62 851-5966-4106</a>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="fa-solid fa-location-dot text-amber-500 mt-0.5 text-sm"></i>
-                            <span class="text-gray-400 text-sm">Jember, Jawa Timur, Indonesia</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Divider & Bottom -->
-            <div
-                class="border-t border-white/10 mt-12 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-                <p class="text-gray-500 text-sm">
-                    &copy; 2026 Terator. Hak cipta dilindungi undang-undang.
-                </p>
-                <p class="text-gray-500 text-sm flex items-center gap-1.5">
-                    Powered by
-                    <a href="https://nexadream.id" target="_blank" rel="noopener noreferrer"
-                        class="text-primary-400 hover:text-primary-300 font-semibold transition-colors">nexadream.id</a>
-                </p>
-            </div>
+    <!-- Plans -->
+    <section id="premium" class="band section">
+      <div class="wrap">
+        <div class="text-center max-w-[720px] mx-auto">
+          <p class="kicker text-[color:var(--slate)] reveal">Gratis dan Premium</p>
+          <h2 class="headline mt-3 reveal d1">Mulai gratis. Buka semuanya saat perlu.</h2>
         </div>
-    </footer>
+        <div class="grid md:grid-cols-2 gap-5 mt-14">
+          <div class="plan tile reveal">
+            <p class="kicker">Gratis</p>
+            <p class="price-label mt-4">Rp0</p>
+            <p class="body-lg mt-2">Cukup untuk surat sehari-hari.</p>
+            <ul class="check-list mt-8">
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>89 template surat</span></li>
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Akun Surat dan tanda tangan digital</span></li>
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Editor surat dan simpan PDF</span></li>
+              <li class="off"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>Template Premium</span></li>
+              <li class="off"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>Kop surat</span></li>
+              <li class="off"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>Bebas iklan</span></li>
+            </ul>
+            <a href="https://play.google.com/store/apps/details?id=com.caraguna.terator" target="_blank" rel="noopener" class="btn btn-lg btn-outline mt-10 self-start">Unduh gratis</a>
+          </div>
+          <div class="plan tile reveal d1" style="box-shadow:0 0 0 2px var(--blue)">
+            <div class="flex items-center justify-between gap-3">
+              <p class="kicker">Premium</p>
+              <span class="badge-premium"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg>Paling lengkap</span>
+            </div>
+            <p class="price-label mt-4">1 atau 12 bulan</p>
+            <p class="body-lg mt-2">Prabayar, tidak diperpanjang otomatis.</p>
+            <ul class="check-list mt-8">
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Semua 289 template, termasuk 200 template Premium</span></li>
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Akun Surat dan tanda tangan digital</span></li>
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Editor surat dan simpan PDF</span></li>
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Kop surat dengan 4 pilihan desain</span></li>
+              <li class=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Bebas iklan</span></li>
+            </ul>
+            <a href="https://play.google.com/store/apps/details?id=com.caraguna.terator" target="_blank" rel="noopener" class="btn btn-lg btn-primary mt-10 self-start">Langganan di aplikasi</a>
+          </div>
+        </div>
+        <p class="text-center text-[12px] text-[color:var(--slate)] mt-8 reveal">
+          Harga setiap paket terlihat di aplikasi sebelum Anda membayar.
+        </p>
+      </div>
+    </section>
 
-    <!-- ==================== SCRIPTS ==================== -->
-    <script src="script.js"></script>
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="wrap">
+        <h2 class="headline reveal">Pertanyaan yang sering diajukan.</h2>
+        <div class="faq mt-10 border-t border-[color:var(--hairline)]">
+          <details class="reveal">
+            <summary>Apakah Terator gratis?<svg class="pm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <div class="ans">Ya. Aplikasi bisa diunduh dan dipakai gratis dengan 89 template. Paket Premium membuka seluruh 289 template, kop surat, dan menghilangkan iklan.</div>
+          </details>
+<details class="reveal">
+            <summary>Bagaimana cara kerja paket Premium?<svg class="pm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <div class="ans">Premium tersedia dalam paket 1 bulan dan 12 bulan. Paketnya prabayar: tidak diperpanjang otomatis, jadi tidak ada tagihan diam-diam. Setelah masa berlaku habis, Anda bisa memperpanjang sendiri dari aplikasi.</div>
+          </details>
+<details class="reveal">
+            <summary>Di mana data Akun Surat saya disimpan?<svg class="pm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <div class="ans">Data Akun Surat, tanda tangan, dan surat yang Anda simpan ada di penyimpanan ponsel Anda sendiri, bukan di server kami.</div>
+          </details>
+<details class="reveal">
+            <summary>Apakah surat bisa diubah setelah terisi otomatis?<svg class="pm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <div class="ans">Bisa. Setiap surat dibuka di editor sebelum disimpan. Anda bebas mengganti kalimat, ukuran huruf, atau menambah poin sebelum menyimpannya sebagai PDF.</div>
+          </details>
+<details class="reveal">
+            <summary>Bisa dipakai di iPhone?<svg class="pm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <div class="ans">Saat ini Terator tersedia untuk Android melalui Google Play.</div>
+          </details>
+<details class="reveal">
+            <summary>Bagaimana kalau ada surat yang belum tersedia?<svg class="pm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <div class="ans">Kirim usulan Anda ke <a class="text-[color:var(--blue-link)] hover:underline" href="mailto:halo@nexadream.id">halo@nexadream.id</a> atau WhatsApp <a class="text-[color:var(--blue-link)] hover:underline" href="https://wa.me/6285159664106" target="_blank" rel="noopener">0851-5966-4106</a>. Usulan dari pengguna jadi bahan kami menyusun template berikutnya.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section pt-0 text-center overflow-hidden">
+      <div class="wrap">
+        <img src="assets/logo/terator-icon.png" alt="" width="96" height="96"
+          class="mx-auto rounded-[22px] shadow-[0_10px_30px_rgba(59,63,230,.25)] reveal" />
+        <h2 class="display mt-8 reveal d1">Surat berikutnya,<br /><span class="text-gradient">biar Terator yang siapkan.</span></h2>
+        <p class="subhead mt-6 reveal d2">Gratis untuk Android.</p>
+        <div class="mt-8 reveal d3">
+          <a href="https://play.google.com/store/apps/details?id=com.caraguna.terator" target="_blank" rel="noopener" class="btn btn-lg btn-dark !px-7 !py-3.5"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3a1.4 1.4 0 0 0-.6 1.2v17a1.4 1.4 0 0 0 .6 1.2l9.5-9.7zM15.2 13.1l2.6 2.6-11.1 6.3zM6.7 2l11.1 6.3-2.6 2.6zM19 9l2.6 1.5a1.7 1.7 0 0 1 0 3L19 15l-2.9-3z"/></svg>Unduh di Google Play</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap-wide py-6 flex flex-wrap items-center justify-center gap-x-1 gap-y-1 text-center">
+      <p>Copyright &copy; <span id="year">2026</span> Terator by
+        <a href="https://nexadream.id" target="_blank" rel="noopener" class="brand-nx"><img
+            src="assets/logo/nexadream.png" alt="" width="18" height="18" />Nexadream</a>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 
 </html>
